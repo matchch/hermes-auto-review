@@ -1,0 +1,5 @@
+name: auto-review
+version: 0.1.0
+kind: standalone
+description: Context-aware automatic approval reviewer for Hermes, ported from agy-auto-review and Codex Guardian.
+entrypoint: __init__.py
